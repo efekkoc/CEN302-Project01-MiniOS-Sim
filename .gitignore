@@ -1,0 +1,6 @@
+minios
+*.o
+*.d
+*.out
+*.log
+.DS_Store
