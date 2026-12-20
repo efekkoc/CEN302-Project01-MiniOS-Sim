@@ -7,9 +7,19 @@ LDFLAGS := -pthread -lm
 TARGET  := minios
 SRCS    := src/main.c \
            src/common.c \
+           src/variant.c \
            src/sched/sched_parse.c \
            src/sched/sched_sim.c \
-           src/sched/sched_output.c
+           src/sched/sched_output.c \
+           src/sync/csem.c \
+           src/sync/sync_main.c \
+           src/sync/sync_counter.c \
+           src/sync/sync_prodcons.c \
+           src/sync/sync_philo.c \
+           src/sync/sync_barber.c \
+           src/deadlock/deadlock_main.c \
+           src/deadlock/deadlock_bank.c \
+           src/deadlock/deadlock_detect.c
 OBJS    := $(SRCS:.c=.o)
 
 .PHONY: all clean test asan tsan

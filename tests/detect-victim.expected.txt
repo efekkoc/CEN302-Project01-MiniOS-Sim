@@ -1,0 +1,3 @@
+DEADLOCK: P0 P1 P2
+Recovery step 1: terminate P1 (units=1, released=[0 1]) -> Available=[0 1]
+NO DEADLOCK (recovered in 1 step)

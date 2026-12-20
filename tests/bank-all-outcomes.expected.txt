@@ -1,0 +1,13 @@
+Available: [3 3 2]
+Need:
+  P0: [7 4 3]
+  P1: [1 2 2]
+  P2: [6 0 0]
+  P3: [0 1 1]
+  P4: [4 3 1]
+Initial State: SAFE (P1 P3 P0 P2 P4)
+Request #1 P1 [1 0 2] -> GRANTED (safe: P1 P3 P0 P2 P4)
+Request #2 P4 [3 3 0] -> DENIED (resources unavailable)
+Request #3 P0 [0 2 0] -> DENIED (unsafe)
+Request #4 P0 [8 0 0] -> DENIED (exceeds need)
+Request #5 P3 [0 1 0] -> GRANTED (safe: P1 P3 P0 P2 P4)

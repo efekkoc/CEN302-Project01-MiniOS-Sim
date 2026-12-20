@@ -1,0 +1,14 @@
+# Deadlock detection: tie-break victim rule (fewest units, higher PID)
+4 2
+# Available
+0 0
+# Allocation
+1 0
+0 1
+1 1
+0 0
+# Request
+0 1
+1 0
+1 1
+0 0

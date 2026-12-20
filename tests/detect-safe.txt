@@ -1,0 +1,12 @@
+# Deadlock detection: no deadlock case
+3 2
+# Available
+1 1
+# Allocation
+1 0
+0 1
+0 0
+# Request
+0 1
+1 0
+0 0

@@ -1,5 +1,8 @@
 #include "common.h"
+#include "deadlock/deadlock.h"
 #include "sched/sched.h"
+#include "sync/sync.h"
+#include "variant.h"
 
 #include <string.h>
 
@@ -13,9 +16,16 @@ int main(int argc, char **argv) {
     if (strcmp(cmd, "sched") == 0) {
         return sched_main(argc - 2, argv + 2);
     }
-    if (strcmp(cmd, "sync") == 0 || strcmp(cmd, "deadlock") == 0 ||
-        strcmp(cmd, "mem") == 0 || strcmp(cmd, "variant") == 0 ||
-        strcmp(cmd, "run") == 0 || strcmp(cmd, "fs") == 0) {
+    if (strcmp(cmd, "sync") == 0) {
+        return sync_main(argc - 2, argv + 2);
+    }
+    if (strcmp(cmd, "deadlock") == 0) {
+        return deadlock_main(argc - 2, argv + 2);
+    }
+    if (strcmp(cmd, "variant") == 0) {
+        return variant_main(argc - 2, argv + 2);
+    }
+    if (strcmp(cmd, "mem") == 0 || strcmp(cmd, "run") == 0 || strcmp(cmd, "fs") == 0) {
         die_msg("not implemented");
         return 1;
     }
